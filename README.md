@@ -6,6 +6,9 @@ This repository is for my course project for SLS 775.
 My project is working with Darija Arabic script and pulls form the [DODA](https://github.com/darija-open-dataset/dataset) (Darija Open Dataset) [page] where volunteers contribute sentences in Darija with English translation and also in Arabic script. 
 I used the sentences file found [here] (https://github.com/darija-open-dataset/dataset/tree/main/sentences)
 
+##Corpus Code
 The Code I used to make the website is listed under the: CODE for 775_final_project.ipynb.
-The code I used to check the accuracy of the Top 100 word (which I ran 3 times) is under: Analysis_Top_100_word_accuracy
-The code I used to find top 100 words round 1, round 2 and round 3 is labeled under those names.
+
+##Accuracy
+The first iteration of finding the top 100 words was in the first cell in the CODE for 775_final_project.
+I ran code to fine the top 100 words from DODA sentences two more times with new code from Gemini. They are labeled accordingly Round 2 and Round 3. Then I checked for the accuracy between all three times. The code I used to check the accuracy of the Top 100 word is under: Analysis_Top_100_word_accuracy.
